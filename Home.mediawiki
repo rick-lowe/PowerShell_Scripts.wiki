@@ -3,8 +3,7 @@ Welcome to the PowerShell_Scripts wiki!<br>
 ==PS Test==
 '''Test''' <br>
 
-``
- $data = Import-Csv myusers.csv
+<code>$data = Import-Csv myusers.csv
 foreach ($user in $data)
 {
 $upn = $user.users
@@ -13,4 +12,4 @@ if (!(Get-ADUser -Filter {UserPrincipalName -eq $upn}))
 Write-Output “$upn doesn’t exist”
 }
 }
-``
+</code>
